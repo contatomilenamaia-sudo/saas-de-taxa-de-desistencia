@@ -1,0 +1,6 @@
+{
+  "name": "DropOff Analytics",
+  "description": "Plataforma SaaS focada em medir taxa de desistência, identificar pontos de atrito críticos na jornada do cliente do e-commerce e sugerir otimizações de conversão via IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
